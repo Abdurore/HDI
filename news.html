@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Updates | Halal Certification Authority Nigeria</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap">
+    <link rel="shortcut icon" href="image/image1-1.png" type="image/x-icon">
+
+        <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="containerr header-container">
+            <div class="logo-container">
+                <!-- Logo image space -->
+                <div class="logo-img">
+                    <img src="image/hcaLogo.png" alt="HDI Logo" class="logo-img">
+                </div>
+                <div class="logo-text">
+                    <h1>Halal And Haram Distinction Development Initiative</h1>
+                    <p><b>FORMERLY HALAL CERTIFICATION AUTHORITY (HCA)</b></p>
+                    <p class="logo-tagline">
+                        ...safeguarding lives through Halal</p>
+                </div>
+            </div>
+
+            <div class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="Services.html">Services</a></li>
+                    <li><a target="_blank" href="https://hdiportal.com">Login/Sign-Up</a></li>
+                    <li><a href="news.html" class="active">News</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h2>News & Updates</h2>
+            <p>Stay informed about the latest developments in Halal certification, industry standards, and HCA Nigeria
+                activities.</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>News & Updates</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Content -->
+    <section class="news-section">
+        <div class="container">
+            <!-- News Filter -->
+
+
+            <!-- Featured News -->
+            <div class="featured-news" id="featuredNews">
+                <!-- Featured news will be loaded here -->
+            </div>
+
+            <!-- News Grid -->
+            <div class="news-grid" id="newsGrid">
+                <!-- Loading State -->
+                <div class="loading-container">
+                    <div class="loading-spinner"></div>
+                    <p class="loading-text">Loading news articles...</p>
+                </div>
+            </div>
+
+            <!-- Empty State (hidden by default) -->
+            <div class="empty-state is-hidden" id="emptyState">
+                <i class="fas fa-newspaper"></i>
+                <h3>No News Available</h3>
+                <p>Check back later for the latest updates and announcements.</p>
+                <a href="index.html" class="btn">Return to Home</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Subscribe to Our Newsletter</h2>
+                <p>Get the latest Halal certification news and updates delivered directly to your inbox.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <img src="image/hcaLogo.png" alt="HCA Logo" class="logo-img">
+                    </div>
+                    <p>The Halal Certification Authority Nigeria is the leading body for Halal certification in Nigeria,
+                        ensuring products and services comply with Islamic Shariah law.</p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/halalcert"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/halalcertng?s=11"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/halalcertnigeria?igsh=ZDIxcXhiZmFwaHNs"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/halalcertng/"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="aboutus.html">About Us</a></li>
+                        <li><a href="Services.html">Services</a></li>
+                        <li><a href="news.html">News & Updates</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 9A, Wing 1, Abiodun Fashakin Crescent, Behind Former LASU
+                        Campus, Anthony, Lagos, Nigeria</p>
+                    <p><i class="fas fa-phone"></i> +234 803 721 8855</p>
+                    <p><i class="fas fa-envelope"></i> info@halalcert.com.ng</p>
+                    <p><i class="fas fa-clock"></i> Mon - Fri: 8:00 AM - 5:00 PM</p>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; <span id="date"></span> Halal Certification Authority Nigeria. All rights reserved. | <a href="#" class="footer-accent-link">Privacy Policy</a> | <a href="#" class="footer-accent-link">Terms of Use</a></p>
+                <p>Design and Development by <a target="_blank" class="footer-accent-link" href="https://theyoungpioneers.com/">Theyoungpioneers</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ===== Mobile Navigation =====
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        mobileToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileToggle.querySelector('i').classList.toggle('fa-bars');
+            mobileToggle.querySelector('i').classList.toggle('fa-times');
+        });
+
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileToggle.querySelector('i').classList.add('fa-bars');
+                mobileToggle.querySelector('i').classList.remove('fa-times');
+            });
+        });
+
+        // ===== Current Year =====
+        document.getElementById('date').textContent = new Date().getFullYear();
+
+        // ===== News Data Storage =====
+        let allNews = [];
+
+        // ===== Category Mapping =====
+        const categoryMap = {
+            'halal': 'Halal',
+            'events': 'Events',
+            'certification': 'Certification',
+            'research': 'Research',
+            'default': 'News'
+        };
+
+        // ===== Load News from API =====
+        async function loadNews() {
+            const newsGrid = document.getElementById('newsGrid');
+            const featuredNews = document.getElementById('featuredNews');
+            const emptyState = document.getElementById('emptyState');
+
+            try {
+                const response = await fetch('https://hca-backend-six.vercel.app/api/news/public');
+                const result = await response.json();
+
+                if (result.success && result.data && result.data.length > 0) {
+                    allNews = result.data.sort((a, b) => new Date(b.date) - new Date(a.date));
+                    renderFeaturedNews(allNews[0]);
+                    renderNewsGrid(allNews);
+                } else {
+                    // Try localStorage fallback
+                    loadFromLocalStorage();
+                }
+            } catch (error) {
+                console.log('API not available, trying localStorage...');
+                loadFromLocalStorage();
+            }
+        }
+
+        // ===== Fallback: Load from LocalStorage =====
+        function loadFromLocalStorage() {
+            const newsGrid = document.getElementById('newsGrid');
+            const featuredNews = document.getElementById('featuredNews');
+            const emptyState = document.getElementById('emptyState');
+
+            const storedNews = localStorage.getItem('hca_news');
+
+            if (!storedNews) {
+                showEmptyState();
+                return;
+            }
+
+            let news = JSON.parse(storedNews);
+            news = news.filter(n => n.status === 'published');
+
+            if (news.length === 0) {
+                showEmptyState();
+                return;
+            }
+
+            allNews = news.sort((a, b) => new Date(b.date) - new Date(a.date));
+            renderFeaturedNews(allNews[0]);
+            renderNewsGrid(allNews);
+        }
+
+        // ===== Show Empty State =====
+        function showEmptyState() {
+            document.getElementById('newsGrid').style.display = 'none';
+            document.getElementById('featuredNews').innerHTML = '';
+            document.getElementById('emptyState').style.display = 'block';
+        }
+
+        // ===== Render Featured News =====
+        function renderFeaturedNews(article) {
+            const featuredNews = document.getElementById('featuredNews');
+            if (!article) return;
+
+            const category = getCategoryClass(article.category);
+            const categoryLabel = categoryMap[article.category] || 'Featured';
+
+            featuredNews.innerHTML = `
+                <article class="featured-news-card">
+                    <div class="featured-img">
+                        <img src="${article.image || 'image/hcaLogo.png'}" alt="${article.title}">
+                        <span class="featured-badge">Featured</span>
+                    </div>
+                    <div class="featured-content">
+                        <div class="featured-meta">
+                            <span><i class="far fa-calendar-alt"></i> ${formatDate(article.date)}</span>
+                            <span><i class="fas fa-tag"></i> ${categoryLabel}</span>
+                        </div>
+                        <h3 class="featured-title">${article.title}</h3>
+                        <p class="featured-excerpt">${article.excerpt}</p>
+                        <button class="btn" onclick="toggleArticle('featured')">
+                            Read Full Article <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <div class="article-full" id="featured-full">
+                            ${article.content || article.excerpt}
+                        </div>
+                    </div>
+                </article>
+            `;
+        }
+
+        // ===== Render News Grid =====
+        function renderNewsGrid(news) {
+            const newsGrid = document.getElementById('newsGrid');
+
+            if (!news || news.length === 0) {
+                showEmptyState();
+                return;
+            }
+
+            newsGrid.style.display = 'grid';
+            document.getElementById('emptyState').style.display = 'none';
+
+            // Skip first article if it's shown as featured
+            const articlesToShow = document.getElementById('featuredNews').innerHTML ? news.slice(1) : news;
+
+            newsGrid.innerHTML = articlesToShow.map((article, index) => {
+                const category = getCategoryClass(article.category);
+                const categoryLabel = categoryMap[article.category] || 'News';
+
+                return `
+                    <article class="news-card">
+                        <div class="news-card-img">
+                            <img src="${article.image || 'image/hcaLogo.png'}" alt="${article.title}">
+                            <span class="news-category-badge ${category}">${categoryLabel}</span>
+                        </div>
+                        <div class="news-card-body">
+                            <div class="news-card-meta">
+                                <span><i class="far fa-calendar-alt"></i> ${formatDate(article.date)}</span>
+                            </div>
+                            <h3 class="news-card-title">${article.title}</h3>
+                            <p class="news-card-excerpt">${article.excerpt}</p>
+                            <div class="news-card-footer">
+                                <button class="read-more" onclick="toggleArticle('article${index}')">
+                                    Read More <i class="fas fa-arrow-right"></i>
+                                </button>
+                                <div class="share-buttons">
+                                    <a href="#" class="share-btn" title="Share on Facebook"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#" class="share-btn" title="Share on Twitter"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" class="share-btn" title="Share on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                </div>
+                            </div>
+                            <div class="article-full" id="article${index}-full">
+                                ${article.content || article.excerpt}
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        // ===== Get Category Class =====
+        function getCategoryClass(category) {
+            if (!category) return 'category-default';
+            const cat = category.toLowerCase();
+            if (cat.includes('halal')) return 'category-halal';
+            if (cat.includes('event')) return 'category-events';
+            if (cat.includes('cert')) return 'category-certification';
+            if (cat.includes('research')) return 'category-research';
+            return 'category-default';
+        }
+
+        // ===== Toggle Article Full Content =====
+        function toggleArticle(articleId) {
+            const fullArticle = document.getElementById(`${articleId}-full`);
+            if (!fullArticle) return;
+
+            const isShown = fullArticle.classList.contains('show');
+
+            // Hide all other articles first
+            document.querySelectorAll('.article-full').forEach(article => {
+                article.classList.remove('show');
+            });
+
+            if (!isShown) {
+                fullArticle.classList.add('show');
+            }
+        }
+
+        // ===== Filter News by Category =====
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function () {
+                // Update active button
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+
+                const filter = this.getAttribute('data-filter');
+
+                if (filter === 'all') {
+                    renderFeaturedNews(allNews[0]);
+                    renderNewsGrid(allNews);
+                } else {
+                    const filtered = allNews.filter(news => {
+                        const cat = (news.category || '').toLowerCase();
+                        return cat.includes(filter);
+                    });
+
+                    if (filtered.length > 0) {
+                        renderFeaturedNews(filtered[0]);
+                        renderNewsGrid(filtered.slice(1));
+                    } else {
+                        document.getElementById('featuredNews').innerHTML = '';
+                        renderNewsGrid(filtered);
+                    }
+                }
+            });
+        });
+
+        // ===== Format Date =====
+        function formatDate(dateString) {
+            if (!dateString) return '';
+            const date = new Date(dateString);
+            return date.toLocaleDateString('en-US', {
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+        }
+
+        // ===== Newsletter Form =====
+        document.getElementById('newsletterForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const email = this.querySelector('input').value;
+            alert(`Thank you for subscribing! We'll send updates to ${email}`);
+            this.reset();
+        });
+
+        // ===== Initialize =====
+        document.addEventListener('DOMContentLoaded', loadNews);
+    </script>
+    
+    <script src="ssl-warning.js"></script>
+    
+</body>
+
+</html>
