@@ -9686,3 +9686,54 @@ body.modal-open {
     color: #8a9e6a;
     margin: auto;
 }
+
+/* ==========================================================================
+   MOBILE RESPONSIVENESS FIXES (homepage)
+   ========================================================================== */
+
+/* Balanced 2x2 stats grid on tablets instead of a 3-up row
+   with a single orphaned 4th item on its own line */
+@media (max-width: 991px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 30px 20px !important;
+    }
+}
+
+/* Compact header on phones: the wordmark is hidden below 480px,
+   so the full-height desktop header just leaves dead space next
+   to the logo and hamburger button */
+@media (max-width: 480px) {
+    .header-container {
+        padding: 10px 16px !important;
+    }
+
+    .header-container .logo-img {
+        height: 42px !important;
+        margin-right: 0 !important;
+    }
+
+    .hero-container {
+        padding-top: 92px !important;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .nav-menu {
+        top: 62px !important;
+        height: calc(100vh - 62px) !important;
+    }
+}
+
+/* Pre-existing bug: hero-slider-section/hero-news-section have a
+   300px min-width that exceeds the available content width on
+   narrow phones (e.g. 320px), causing horizontal page scroll */
+@media (max-width: 360px) {
+
+    .hero-slider-section,
+    .hero-news-section {
+        min-width: 0 !important;
+    }
+}
