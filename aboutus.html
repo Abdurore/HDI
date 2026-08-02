@@ -17,18 +17,20 @@
     <!-- Header -->
     <header>
         <div class="containerr header-container">
-            <div class="logo-container">
-                <!-- Logo image space -->
-                <div class="logo-img">
-                    <img src="image/hcaLogo.png" alt="HDI Logo" class="logo-img">
+            <a href="index.html" class="logo-container-link" aria-label="HDI Nigeria home">
+                <div class="logo-container">
+                    <!-- Logo image space -->
+                    <div class="logo-img">
+                        <img src="image/hcaLogo.png" alt="HDI Logo" class="logo-img">
+                    </div>
+                    <div class="logo-text">
+                        <h1>Halal And Haram Distinction Development Initiative</h1>
+                        <p><b>FORMERLY HALAL CERTIFICATION AUTHORITY (HCA)</b></p>
+                        <p class="logo-tagline">
+                            ...safeguarding lives through Halal</p>
+                    </div>
                 </div>
-                <div class="logo-text">
-                    <h1>Halal And Haram Distinction Development Initiative</h1>
-                    <p><b>FORMERLY HALAL CERTIFICATION AUTHORITY (HCA)</b></p>
-                    <p class="logo-tagline">
-                        ...safeguarding lives through Halal</p>
-                </div>
-            </div>
+            </a>
 
             <div class="mobile-toggle" id="mobileToggle">
                 <i class="fas fa-bars"></i>
@@ -39,9 +41,9 @@
                     <li><a href="index.html">Home</a></li>
                     <li><a href="aboutus.html" class="active">About Us</a></li>
                     <li><a href="Services.html">Services</a></li>
+                    <li><a href="news.html">News</a></li>
                     <li><a target="_blank" href="https://hdiportal.com">Login/Sign-Up</a>
                     </li>
-                    <li><a href="news.html">News</a></li>
                     <li><a href="contact.html">Contact US</a></li>
 
                 </ul>
@@ -134,32 +136,6 @@
             <div class="values-wheel-wrapper">
                 <!-- PIQT Donut Wheel -->
                 <div class="piqt-wheel-container">
-                    <!-- SVG Cycle Arrows -->
-                    <svg class="cycle-arrows-svg" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <!-- Top Arrow (Left to Right) -->
-                        <path d="M 120 75 Q 200 45 280 75" stroke="rgba(255,255,255,0.7)" stroke-width="2.5"
-                            stroke-dasharray="6 4" fill="none" />
-                        <path d="M 270 65 L 285 76 L 270 87" stroke="rgba(255,255,255,0.9)" stroke-width="2.5"
-                            fill="none" stroke-linecap="round" />
-
-                        <!-- Right Arrow (Top to Bottom) -->
-                        <path d="M 325 120 Q 355 200 325 280" stroke="rgba(255,255,255,0.7)" stroke-width="2.5"
-                            stroke-dasharray="6 4" fill="none" />
-                        <path d="M 315 270 L 324 285 L 335 270" stroke="rgba(255,255,255,0.9)" stroke-width="2.5"
-                            fill="none" stroke-linecap="round" />
-
-                        <!-- Bottom Arrow (Right to Left) -->
-                        <path d="M 280 325 Q 200 355 120 325" stroke="rgba(255,255,255,0.7)" stroke-width="2.5"
-                            stroke-dasharray="6 4" fill="none" />
-                        <path d="M 130 315 L 115 324 L 130 335" stroke="rgba(255,255,255,0.9)" stroke-width="2.5"
-                            fill="none" stroke-linecap="round" />
-
-                        <!-- Left Arrow (Bottom to Top) -->
-                        <path d="M 75 280 Q 45 200 75 120" stroke="rgba(255,255,255,0.7)" stroke-width="2.5"
-                            stroke-dasharray="6 4" fill="none" />
-                        <path d="M 85 130 L 76 115 L 65 130" stroke="rgba(255,255,255,0.9)" stroke-width="2.5"
-                            fill="none" stroke-linecap="round" />
-                    </svg>
 
                     <!-- Quadrants Floating Labels -->
                     <div class="piqt-label label-p">Professionalism</div>
@@ -538,15 +514,15 @@
             </div><!-- /group-management -->
 
             <!-- ── Shariah Board Group ── -->
-            <div class="team-group" id="group-shariah" style="display:none;">
-                <p class="text-center" style="color:#888;font-style:italic;margin-bottom:1.5rem;">
+            <div class="team-group is-hidden-group" id="group-shariah">
+                <p class="text-center team-placeholder-note">
                     &#x26A0; Placeholder entries — replace with real Shariah Board member data.
                 </p>
                 <div class="leadership-carousel-container">
-                    <div class="leadership-carousel-track" style="justify-content:center;">
-                        <div class="team-member-carousel" style="cursor:default; opacity:0.7;">
-                            <div class="member-img" style="background:#e8f0dc;">
-                                <i class="fas fa-user" style="font-size:3rem;color:#8a9e6a;margin:auto;"></i>
+                    <div class="leadership-carousel-track is-centered">
+                        <div class="team-member-carousel is-placeholder">
+                            <div class="member-img is-placeholder-img">
+                                <i class="fas fa-user"></i>
                             </div>
                             <div class="member-info">
                                 <h3 class="member-name">[Shariah Scholar 1]</h3>
@@ -554,9 +530,9 @@
                                 <p class="member-bio">Placeholder — add name, credentials and biography.</p>
                             </div>
                         </div>
-                        <div class="team-member-carousel" style="cursor:default; opacity:0.7;">
-                            <div class="member-img" style="background:#e8f0dc;">
-                                <i class="fas fa-user" style="font-size:3rem;color:#8a9e6a;margin:auto;"></i>
+                        <div class="team-member-carousel is-placeholder">
+                            <div class="member-img is-placeholder-img">
+                                <i class="fas fa-user"></i>
                             </div>
                             <div class="member-info">
                                 <h3 class="member-name">[Shariah Scholar 2]</h3>
@@ -564,9 +540,9 @@
                                 <p class="member-bio">Placeholder — add name, credentials and biography.</p>
                             </div>
                         </div>
-                        <div class="team-member-carousel" style="cursor:default; opacity:0.7;">
-                            <div class="member-img" style="background:#e8f0dc;">
-                                <i class="fas fa-user" style="font-size:3rem;color:#8a9e6a;margin:auto;"></i>
+                        <div class="team-member-carousel is-placeholder">
+                            <div class="member-img is-placeholder-img">
+                                <i class="fas fa-user"></i>
                             </div>
                             <div class="member-info">
                                 <h3 class="member-name">[Shariah Scholar 3]</h3>
@@ -579,15 +555,15 @@
             </div><!-- /group-shariah -->
 
             <!-- ── Staff Group ── -->
-            <div class="team-group" id="group-staff" style="display:none;">
-                <p class="text-center" style="color:#888;font-style:italic;margin-bottom:1.5rem;">
+            <div class="team-group is-hidden-group" id="group-staff">
+                <p class="text-center team-placeholder-note">
                     &#x26A0; Placeholder entries — replace with real Staff member data.
                 </p>
                 <div class="leadership-carousel-container">
-                    <div class="leadership-carousel-track" style="justify-content:center;">
-                        <div class="team-member-carousel" style="cursor:default; opacity:0.7;">
-                            <div class="member-img" style="background:#e8f0dc;">
-                                <i class="fas fa-user" style="font-size:3rem;color:#8a9e6a;margin:auto;"></i>
+                    <div class="leadership-carousel-track is-centered">
+                        <div class="team-member-carousel is-placeholder">
+                            <div class="member-img is-placeholder-img">
+                                <i class="fas fa-user"></i>
                             </div>
                             <div class="member-info">
                                 <h3 class="member-name">[Staff Member 1]</h3>
@@ -595,9 +571,9 @@
                                 <p class="member-bio">Placeholder — add name and role description.</p>
                             </div>
                         </div>
-                        <div class="team-member-carousel" style="cursor:default; opacity:0.7;">
-                            <div class="member-img" style="background:#e8f0dc;">
-                                <i class="fas fa-user" style="font-size:3rem;color:#8a9e6a;margin:auto;"></i>
+                        <div class="team-member-carousel is-placeholder">
+                            <div class="member-img is-placeholder-img">
+                                <i class="fas fa-user"></i>
                             </div>
                             <div class="member-info">
                                 <h3 class="member-name">[Staff Member 2]</h3>
@@ -605,9 +581,9 @@
                                 <p class="member-bio">Placeholder — add name and role description.</p>
                             </div>
                         </div>
-                        <div class="team-member-carousel" style="cursor:default; opacity:0.7;">
-                            <div class="member-img" style="background:#e8f0dc;">
-                                <i class="fas fa-user" style="font-size:3rem;color:#8a9e6a;margin:auto;"></i>
+                        <div class="team-member-carousel is-placeholder">
+                            <div class="member-img is-placeholder-img">
+                                <i class="fas fa-user"></i>
                             </div>
                             <div class="member-info">
                                 <h3 class="member-name">[Staff Member 3]</h3>
@@ -697,15 +673,19 @@
     <footer>
         <div class="container">
             <div class="footer-content">
-                <div class="footer-logo">
-                    <div class="logo-img">
-                        <img src="image/hcaLogo.png" alt="HCA Logo" class="logo-img">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <img src="image/hcaLogo.png" alt="HDI Logo" class="logo-img">
                     </div>
-                    <div class="footer-about">
-                        <p>The Halal And Haram Distinction Development Initiative (HDI) Nigeria is the leading body for
-                            Halal certification in Nigeria, ensuring products and services comply with Islamic Shariah
-                            law.</p>
-                        <a href="Services.html" class="btn">Get Certified</a>
+                    <p>The Halal And Haram Distinction Development Initiative (HDI) Nigeria is the leading body for
+                        Halal certification in Nigeria, ensuring products and services comply with Islamic Shariah
+                        law.</p>
+                    <a href="Services.html" class="btn">Get Certified</a>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/halalcert" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/halalcertng?s=11" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/halalcertnigeria?igsh=ZDIxcXhiZmFwaHNs" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/halalcertng/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
                     </div>
                 </div>
 
@@ -714,29 +694,21 @@
                     <ul>
                         <li><a href="index.html">Home</a></li>
                         <li><a href="aboutus.html">About Us</a></li>
+                        <li><a href="aboutus.html#team">Our Team</a></li>
                         <li><a href="Services.html">Services</a></li>
-                        <li><a target="_blank" href="https://hdiportal.com">Login/Register</a></li>
                         <li><a href="news.html">News &amp; Updates</a></li>
+                        <li><a target="_blank" href="https://hdiportal.com">Login/Register</a></li>
                         <li><a href="contact.html">Contact Us</a></li>
                     </ul>
                 </div>
 
                 <div class="footer-contact">
                     <h3>Contact Info</h3>
-                    <p><i class="fas fa-map-marker-alt"></i> 9A,Wing 1, Abiodun Fashakin Crecent,Behind Former Lasu
-                        Campus,Anthony, Lagos,Nigeria</p>
-                    <p><i class="fas fa-phone"></i> (+234) 803 721 88557</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 9A, Wing 1, Abiodun Fashakin Crescent, Behind Former Lasu
+                        Campus, Anthony, Lagos, Nigeria</p>
+                    <p><i class="fas fa-phone"></i> (+234) 803 721 8855</p>
                     <p><i class="fas fa-envelope"></i> info@halalcert.com.ng</p>
                     <p><i class="fas fa-clock"></i> Mon - Fri: 8:00 AM - 5:00 PM</p>
-                    <div class="social-icons footer-social">
-                        <a href="https://www.facebook.com/halalcert" class="social-link"><i
-                                class="fab fa-facebook"></i></a>
-                        <a href="https://x.com/halalcertng?s=11" class="social-link"><i class="fab fa-twitter"></i></a>
-                        <a href="https://www.instagram.com/halalcertnigeria?igsh=ZDIxcXhiZmFwaHNs"
-                            class="social-link"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.linkedin.com/company/halalcertng/" class="social-link"><i
-                                class="fab fa-linkedin"></i></a>
-                    </div>
                 </div>
             </div>
 

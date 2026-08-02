@@ -6950,6 +6950,11 @@
             line-height: 1.8;
         }
 
+        .footer-about .btn {
+            display: inline-block;
+            margin-bottom: 25px;
+        }
+
         .footer-social {
             display: flex;
             gap: 12px;
@@ -9387,4 +9392,297 @@ footer .footer-logo img.logo-img {
         margin-left: 0 !important;
         margin-top: 12px !important;
     }
+}
+
+/* ==========================================================================
+   FINAL CLEANUP LAYER
+   Consolidated overrides applied last so they win the cascade cleanly,
+   without having to hunt down every legacy duplicate rule above.
+   ========================================================================== */
+
+/* ---- Remove photographic background images from page headers & impact
+   section on every page; replace with a flat brand gradient ---- */
+.page-hero,
+.statistics {
+    background-image: none !important;
+    background-attachment: scroll !important;
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%) !important;
+}
+
+/* ---- Logo now links home: strip default anchor styling ---- */
+.logo-container-link {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.logo-container-link:hover {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ---- PIQT Values Wheel: cleaner true-circle wheel ---- */
+.cycle-arrows-svg {
+    display: none !important;
+}
+
+.piqt-donut {
+    overflow: hidden !important;
+    padding: 0 !important;
+    gap: 3px !important;
+}
+
+.piqt-quadrant {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+.piqt-quadrant:hover {
+    transform: none !important;
+}
+
+.piqt-wheel-container {
+    filter: drop-shadow(0 15px 30px rgba(10, 92, 54, 0.18));
+}
+
+/* ==========================================================================
+   NEWS ARTICLE MODAL
+   ========================================================================== */
+.article-modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 20, 15, 0.65);
+    backdrop-filter: blur(4px);
+    z-index: 2000;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.article-modal-overlay.active {
+    display: flex;
+}
+
+.article-modal {
+    background: #ffffff;
+    width: 100%;
+    max-width: 720px;
+    max-height: 85vh;
+    border-radius: 14px;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+    animation: articleModalIn 0.25s ease;
+}
+
+@keyframes articleModalIn {
+    from { opacity: 0; transform: translateY(20px) scale(0.98); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.article-modal-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    border: none;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 5;
+    transition: background 0.2s ease;
+}
+
+.article-modal-close:hover {
+    background: var(--primary-color);
+}
+
+.article-modal-img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.article-modal-body {
+    padding: 30px 32px 36px;
+}
+
+.article-modal-meta {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    color: var(--gray-color);
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+}
+
+.article-modal-body h2 {
+    color: var(--primary-color);
+    font-size: 1.7rem;
+    margin-bottom: 16px;
+    line-height: 1.3;
+}
+
+.article-modal-content-text {
+    color: var(--dark-color);
+    line-height: 1.75;
+    font-size: 1rem;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+@media (max-width: 576px) {
+    .article-modal {
+        max-height: 92vh;
+        border-radius: 10px;
+    }
+
+    .article-modal-img {
+        height: 180px;
+    }
+
+    .article-modal-body {
+        padding: 22px 18px 28px;
+    }
+
+    .article-modal-body h2 {
+        font-size: 1.35rem;
+    }
+}
+
+/* ==========================================================================
+   HOMEPAGE-ONLY OVERRIDES
+   (moved out of an inline <style> block in index.html so all styling
+   lives in this one stylesheet)
+   ========================================================================== */
+.section {
+    padding: 110px 0 !important;
+}
+
+/* Clean About Image Container (no card box/shadow/border) */
+.about-image {
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    overflow: visible !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-image img {
+    max-width: 320px !important;
+    width: 100%;
+    height: auto !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    filter: none !important;
+    display: block !important;
+    object-fit: contain;
+}
+
+.about-image:hover img {
+    transform: none !important;
+}
+
+/* Client Logo Marquee */
+.clients-marquee-section {
+    padding: 5rem 0 !important;
+    background: var(--light-bg, #f8f9fa);
+    overflow: hidden;
+}
+
+.clients-marquee-wrapper {
+    width: 100%;
+    overflow: hidden;
+    padding: 15px 0;
+}
+
+.clients-marquee-track {
+    display: flex;
+    align-items: center;
+    gap: 3.5rem;
+    width: max-content;
+    animation: clientsScroll 35s linear infinite;
+}
+
+.clients-marquee-track:hover {
+    animation-play-state: paused;
+}
+
+.clients-marquee-track img {
+    height: 85px !important;
+    width: auto !important;
+    max-width: 220px !important;
+    object-fit: contain !important;
+    flex-shrink: 0 !important;
+    transition: transform 0.3s ease;
+}
+
+.clients-marquee-track img:hover {
+    transform: scale(1.08);
+}
+
+@keyframes clientsScroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+.clients-heading {
+    margin-bottom: 1.5rem;
+}
+
+.clients-subheading {
+    color: var(--gray-color);
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+    text-align: center;
+}
+
+.view-all-news-wrap {
+    text-align: center;
+    margin-top: 2.5rem;
+}
+
+/* Team "coming soon" placeholder group (aboutus.html) */
+.team-group.is-hidden-group {
+    display: none;
+}
+
+.team-placeholder-note {
+    text-align: center;
+    color: #888;
+    font-style: italic;
+    margin-bottom: 1.5rem;
+}
+
+.leadership-carousel-track.is-centered {
+    justify-content: center;
+}
+
+.team-member-carousel.is-placeholder {
+    cursor: default;
+    opacity: 0.7;
+}
+
+.member-img.is-placeholder-img {
+    background: #e8f0dc;
+}
+
+.member-img.is-placeholder-img .fa-user {
+    font-size: 3rem;
+    color: #8a9e6a;
+    margin: auto;
 }

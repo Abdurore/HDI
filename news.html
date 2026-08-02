@@ -17,18 +17,20 @@
     <!-- Header -->
     <header>
         <div class="containerr header-container">
-            <div class="logo-container">
-                <!-- Logo image space -->
-                <div class="logo-img">
-                    <img src="image/hcaLogo.png" alt="HDI Logo" class="logo-img">
+            <a href="index.html" class="logo-container-link" aria-label="HDI Nigeria home">
+                <div class="logo-container">
+                    <!-- Logo image space -->
+                    <div class="logo-img">
+                        <img src="image/hcaLogo.png" alt="HDI Logo" class="logo-img">
+                    </div>
+                    <div class="logo-text">
+                        <h1>Halal And Haram Distinction Development Initiative</h1>
+                        <p><b>FORMERLY HALAL CERTIFICATION AUTHORITY (HCA)</b></p>
+                        <p class="logo-tagline">
+                            ...safeguarding lives through Halal</p>
+                    </div>
                 </div>
-                <div class="logo-text">
-                    <h1>Halal And Haram Distinction Development Initiative</h1>
-                    <p><b>FORMERLY HALAL CERTIFICATION AUTHORITY (HCA)</b></p>
-                    <p class="logo-tagline">
-                        ...safeguarding lives through Halal</p>
-                </div>
-            </div>
+            </a>
 
             <div class="mobile-toggle" id="mobileToggle">
                 <i class="fas fa-bars"></i>
@@ -39,10 +41,10 @@
                     <li><a href="index.html">Home</a></li>
                     <li><a href="aboutus.html">About Us</a></li>
                     <li><a href="Services.html">Services</a></li>
-                    <li><a target="_blank" href="https://hdiportal.com">Login/Sign-Up</a></li>
                     <li><a href="news.html" class="active">News</a></li>
+                    <li><a target="_blank" href="https://hdiportal.com">Login/Sign-Up</a></li>
                     <li><a href="contact.html">Contact Us</a></li>
-                    
+
                 </ul>
             </nav>
         </div>
@@ -112,16 +114,17 @@
             <div class="footer-content">
                 <div class="footer-about">
                     <div class="footer-logo">
-                        <img src="image/hcaLogo.png" alt="HCA Logo" class="logo-img">
+                        <img src="image/hcaLogo.png" alt="HDI Logo" class="logo-img">
                     </div>
-                    <p>The Halal Certification Authority Nigeria is the leading body for Halal certification in Nigeria,
-                        ensuring products and services comply with Islamic Shariah law.</p>
+                    <p>The Halal And Haram Distinction Development Initiative (HDI) Nigeria is the leading body for
+                        Halal certification in Nigeria, ensuring products and services comply with Islamic Shariah
+                        law.</p>
+                    <a href="Services.html" class="btn">Get Certified</a>
                     <div class="footer-social">
-                        <a href="https://www.facebook.com/halalcert"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://x.com/halalcertng?s=11"><i class="fab fa-twitter"></i></a>
-                        <a href="https://www.instagram.com/halalcertnigeria?igsh=ZDIxcXhiZmFwaHNs"><i
-                                class="fab fa-instagram"></i></a>
-                        <a href="https://www.linkedin.com/company/halalcertng/"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.facebook.com/halalcert" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/halalcertng?s=11" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/halalcertnigeria?igsh=ZDIxcXhiZmFwaHNs" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/halalcertng/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
                     </div>
                 </div>
 
@@ -130,28 +133,38 @@
                     <ul>
                         <li><a href="index.html">Home</a></li>
                         <li><a href="aboutus.html">About Us</a></li>
+                        <li><a href="aboutus.html#team">Our Team</a></li>
                         <li><a href="Services.html">Services</a></li>
-                        <li><a href="news.html">News & Updates</a></li>
+                        <li><a href="news.html">News &amp; Updates</a></li>
+                        <li><a target="_blank" href="https://hdiportal.com">Login/Register</a></li>
                         <li><a href="contact.html">Contact Us</a></li>
                     </ul>
                 </div>
 
                 <div class="footer-contact">
                     <h3>Contact Info</h3>
-                    <p><i class="fas fa-map-marker-alt"></i> 9A, Wing 1, Abiodun Fashakin Crescent, Behind Former LASU
+                    <p><i class="fas fa-map-marker-alt"></i> 9A, Wing 1, Abiodun Fashakin Crescent, Behind Former Lasu
                         Campus, Anthony, Lagos, Nigeria</p>
-                    <p><i class="fas fa-phone"></i> +234 803 721 8855</p>
+                    <p><i class="fas fa-phone"></i> (+234) 803 721 8855</p>
                     <p><i class="fas fa-envelope"></i> info@halalcert.com.ng</p>
                     <p><i class="fas fa-clock"></i> Mon - Fri: 8:00 AM - 5:00 PM</p>
                 </div>
             </div>
 
             <div class="copyright">
-                <p>&copy; <span id="date"></span> Halal Certification Authority Nigeria. All rights reserved. | <a href="#" class="footer-accent-link">Privacy Policy</a> | <a href="#" class="footer-accent-link">Terms of Use</a></p>
-                <p>Design and Development by <a target="_blank" class="footer-accent-link" href="https://theyoungpioneers.com/">Theyoungpioneers</a></p>
+                <p>&copy; <span id="date"></span> Halal And Haram Distinction Development Initiative Nigeria. All rights reserved. | <a href="#" class="footer-accent-link">Privacy Policy</a> | <a href="#" class="footer-accent-link">Terms of Use</a> <br>
+                Design and Development by <a target="_blank" class="footer-accent-link" href="https://theyoungpioneers.com/">Theyoungpioneers</a></p>
             </div>
         </div>
     </footer>
+
+    <!-- Article Modal -->
+    <div class="article-modal-overlay" id="articleModalOverlay">
+        <div class="article-modal">
+            <button class="article-modal-close" id="articleModalClose" aria-label="Close article"><i class="fas fa-times"></i></button>
+            <div id="articleModalBody"></div>
+        </div>
+    </div>
 
     <script>
         // ===== Mobile Navigation =====
@@ -177,6 +190,7 @@
 
         // ===== News Data Storage =====
         let allNews = [];
+        const articleStore = {};
 
         // ===== Category Mapping =====
         const categoryMap = {
@@ -251,6 +265,7 @@
 
             const category = getCategoryClass(article.category);
             const categoryLabel = categoryMap[article.category] || 'Featured';
+            articleStore['featured'] = article;
 
             featuredNews.innerHTML = `
                 <article class="featured-news-card">
@@ -265,12 +280,9 @@
                         </div>
                         <h3 class="featured-title">${article.title}</h3>
                         <p class="featured-excerpt">${article.excerpt}</p>
-                        <button class="btn" onclick="toggleArticle('featured')">
+                        <button class="btn" onclick="openArticleModal('featured')">
                             Read Full Article <i class="fas fa-arrow-right"></i>
                         </button>
-                        <div class="article-full" id="featured-full">
-                            ${article.content || article.excerpt}
-                        </div>
                     </div>
                 </article>
             `;
@@ -294,6 +306,7 @@
             newsGrid.innerHTML = articlesToShow.map((article, index) => {
                 const category = getCategoryClass(article.category);
                 const categoryLabel = categoryMap[article.category] || 'News';
+                articleStore[`article${index}`] = article;
 
                 return `
                     <article class="news-card">
@@ -308,7 +321,7 @@
                             <h3 class="news-card-title">${article.title}</h3>
                             <p class="news-card-excerpt">${article.excerpt}</p>
                             <div class="news-card-footer">
-                                <button class="read-more" onclick="toggleArticle('article${index}')">
+                                <button class="read-more" onclick="openArticleModal('article${index}')">
                                     Read More <i class="fas fa-arrow-right"></i>
                                 </button>
                                 <div class="share-buttons">
@@ -316,9 +329,6 @@
                                     <a href="#" class="share-btn" title="Share on Twitter"><i class="fab fa-twitter"></i></a>
                                     <a href="#" class="share-btn" title="Share on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
                                 </div>
-                            </div>
-                            <div class="article-full" id="article${index}-full">
-                                ${article.content || article.excerpt}
                             </div>
                         </div>
                     </article>
@@ -337,22 +347,45 @@
             return 'category-default';
         }
 
-        // ===== Toggle Article Full Content =====
-        function toggleArticle(articleId) {
-            const fullArticle = document.getElementById(`${articleId}-full`);
-            if (!fullArticle) return;
+        // ===== Article Modal =====
+        const articleModalOverlay = document.getElementById('articleModalOverlay');
+        const articleModalBody = document.getElementById('articleModalBody');
+        const articleModalClose = document.getElementById('articleModalClose');
 
-            const isShown = fullArticle.classList.contains('show');
+        function openArticleModal(articleId) {
+            const article = articleStore[articleId];
+            if (!article) return;
 
-            // Hide all other articles first
-            document.querySelectorAll('.article-full').forEach(article => {
-                article.classList.remove('show');
-            });
+            const categoryLabel = categoryMap[article.category] || 'News';
 
-            if (!isShown) {
-                fullArticle.classList.add('show');
-            }
+            articleModalBody.innerHTML = `
+                ${article.image ? `<img class="article-modal-img" src="${article.image}" alt="${article.title}">` : ''}
+                <div class="article-modal-body">
+                    <div class="article-modal-meta">
+                        <span><i class="far fa-calendar-alt"></i> ${formatDate(article.date)}</span>
+                        <span><i class="fas fa-tag"></i> ${categoryLabel}</span>
+                    </div>
+                    <h2>${article.title}</h2>
+                    <div class="article-modal-content-text">${article.content || article.excerpt}</div>
+                </div>
+            `;
+
+            articleModalOverlay.classList.add('active');
+            document.body.classList.add('modal-open');
         }
+
+        function closeArticleModal() {
+            articleModalOverlay.classList.remove('active');
+            document.body.classList.remove('modal-open');
+        }
+
+        articleModalClose.addEventListener('click', closeArticleModal);
+        articleModalOverlay.addEventListener('click', (e) => {
+            if (e.target === articleModalOverlay) closeArticleModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeArticleModal();
+        });
 
         // ===== Filter News by Category =====
         document.querySelectorAll('.filter-btn').forEach(btn => {
